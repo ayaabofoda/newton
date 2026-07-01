@@ -1,0 +1,17 @@
+{
+  "name": "newtons-cradle",
+  "version": "1.0.0",
+  "description": "3D Newton's Cradle Simulation",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0",
+    "lil-gui": "^0.19.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
